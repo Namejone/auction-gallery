@@ -1,0 +1,65 @@
+[
+  {
+    "id": 101,
+    "title": "Vintage Leica M3 Camera",
+    "description": "A well-preserved classic 35mm SLR camera. Includes a leather case and a 50mm lens. Perfect for collectors.",
+    "currentBidPrice": 150.5,
+    "timeLeft": "02h 15m",
+    "bidsCount": 12,
+    "image": "https://i.ibb.co.com/xq1GhjyY/Bid1-min.png"
+  },
+  {
+    "id": 102,
+    "title": "1965 Gibson SG Standard Electric Guitar",
+    "description": "Handcrafted solid oak desk with a sleek finish. Ideal for home office setups and modern interiors.",
+    "currentBidPrice": 420.0,
+    "timeLeft": "1d 04h",
+    "bidsCount": 8,
+    "image": "https://i.ibb.co.com/qFJXb5MF/Bid2-min.png"
+  },
+  {
+    "id": 103,
+    "title": "Original Apple Macintosh 128K (1984)",
+    "description": "Top-tier audio quality with active noise cancellation. Barely used, comes with original packaging.",
+    "currentBidPrice": 185.0,
+    "timeLeft": "45m 10s",
+    "bidsCount": 25,
+    "image": "https://i.ibb.co.com/ycyhSr2b/Bid3-min.png"
+  },
+  {
+    "id": 104,
+    "title": "Rolex Submariner 16610",
+    "description": "Original 24x36 abstract oil painting on canvas. Signed by the artist. Deep blue and gold tones.",
+    "currentBidPrice": 890.0,
+    "timeLeft": "3d 12h",
+    "bidsCount": 5,
+    "image": "https://i.ibb.co.com/4wQqDWNp/Bid4-min.png"
+  },
+  {
+    "id": 105,
+    "title": "First Edition 'The Great Gatsby' by F. Scott Fitzgerald",
+    "description": "RGB backlit mechanical keyboard with blue switches. Tactile feedback and highly durable keys.",
+    "currentBidPrice": 65.25,
+    "timeLeft": "05h 30m",
+    "bidsCount": 14,
+    "image": "https://i.ibb.co.com/mVwDc2cP/Bid5-min.png"
+  },
+  {
+    "id": 106,
+    "title": "Mid-Century Modern Eames Lounge Chair",
+    "description": "Rare colorway from a 2024 collaboration. Brand new in box (BNIB) with authentication tags.",
+    "currentBidPrice": 310.0,
+    "timeLeft": "18h 20m",
+    "bidsCount": 31,
+    "image": "https://i.ibb.co.com/Ld7n0pkx/Bid6-min.png"
+  },
+  {
+    "id": 107,
+    "title": "Banksy Original Screen Print",
+    "description": "Track your heart rate, sleep, and workouts. Water-resistant up to 50 meters with 7-day battery life.",
+    "currentBidPrice": 120.0,
+    "timeLeft": "01h 05m",
+    "bidsCount": 19,
+    "image": "https://i.ibb.co.com/mVht1rKL/Bid7-min.png"
+  }
+]
