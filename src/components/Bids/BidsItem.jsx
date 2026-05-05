@@ -9,7 +9,7 @@ function BidsItem({ productItem, handleBidEvent, favItems }) {
     return (
         <tr className={`bg-white hover:bg-gray-50 transition-colors border-b border-gray-100 ${isClicked ? "cursor-not-allowed" : 'cursor-pointer'}`}>
 
-            <td className="p-3 flex flex-wrap gap-2 items-center">
+            <td className="p-3 flex flex-wrap md:flex-nowrap gap-2 items-center">
                 <div className="avatar">
                     <div className="w-20 h-20 rounded-lg overflow-hidden">
                         <img
